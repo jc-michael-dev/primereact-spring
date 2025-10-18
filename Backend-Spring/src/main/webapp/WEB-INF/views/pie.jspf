@@ -1,0 +1,18 @@
+<%--
+  Created by IntelliJ IDEA.
+  User: bmjc_
+  Date: 3/6/2024
+  Time: 6:04 PM
+  To change this template use File | Settings | File Templates.
+--%>
+
+<footer id="main-footer" class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+    <div class="col-md-4 d-flex align-items-center">
+					<span class="text-muted">
+						Responsable del ejercicio: Michael Jimenez Ceron. Instituto Tecnol&oacute;gico de Orizaba.
+					</span>
+    </div>
+</footer>
+</div>
+</body>
+</html>
